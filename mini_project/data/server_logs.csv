@@ -1,0 +1,361 @@
+timestamp,service,level,status_code,response_ms,message
+2026-12-07 10:00:00,search,WARN,429,73,search health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:00:15,payments,INFO,200,107,payments health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:00:30,search,INFO,200,71,search health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:00:45,payments,INFO,200,53,payments health check ok from ip 10.24.18.12 user oncall.test@example.com
+2026-12-07 10:01:00,auth,INFO,200,104,auth health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:01:15,auth,WARN,429,211,auth health check ok from ip 10.90.3.204 user oncall.test@example.com
+2026-12-07 10:01:30,payments,INFO,200,195,payments health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:01:45,auth,INFO,200,153,auth health check ok from ip 192.168.1.45 user user42@example.org
+2026-12-07 10:02:00,auth,INFO,200,100,auth health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:02:15,auth,INFO,200,142,auth health check ok from ip 10.24.18.12 user user42@example.org
+2026-12-07 10:02:30,payments,WARN,429,199,payments health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:02:45,search,INFO,200,162,search health check ok from ip 10.24.18.12 user user42@example.org
+2026-12-07 10:03:00,auth,INFO,200,186,auth health check ok from ip 192.168.1.45 user billing.ops@example.net
+2026-12-07 10:03:15,search,INFO,200,137,search health check ok from ip 172.16.8.91 user billing.ops@example.net
+2026-12-07 10:03:30,auth,INFO,200,56,auth health check ok from ip 172.16.8.91 user user42@example.org
+2026-12-07 10:03:45,auth,WARN,429,104,auth health check ok from ip 10.24.18.12 user user42@example.org
+2026-12-07 10:04:00,payments,INFO,200,161,payments health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:04:15,payments,INFO,200,135,payments health check ok from ip 172.16.8.91 user billing.ops@example.net
+2026-12-07 10:04:30,payments,INFO,200,219,payments health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:04:45,search,INFO,200,88,search health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:05:00,payments,WARN,429,142,payments health check ok from ip 192.168.1.45 user billing.ops@example.net
+2026-12-07 10:05:15,search,INFO,200,187,search health check ok from ip 172.16.8.91 user billing.ops@example.net
+2026-12-07 10:05:30,payments,INFO,200,59,payments health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:05:45,payments,INFO,200,147,payments health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:06:00,auth,INFO,200,190,auth health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:06:15,search,WARN,429,172,search health check ok from ip 10.90.3.204 user billing.ops@example.net
+2026-12-07 10:06:30,payments,INFO,200,81,payments health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:06:45,auth,INFO,200,188,auth health check ok from ip 192.168.1.45 user billing.ops@example.net
+2026-12-07 10:07:00,search,INFO,200,154,search health check ok from ip 10.90.3.204 user user42@example.org
+2026-12-07 10:07:15,auth,INFO,200,80,auth health check ok from ip 10.90.3.204 user oncall.test@example.com
+2026-12-07 10:07:30,auth,WARN,429,73,auth health check ok from ip 172.16.8.91 user billing.ops@example.net
+2026-12-07 10:07:45,auth,INFO,200,219,auth health check ok from ip 10.90.3.204 user billing.ops@example.net
+2026-12-07 10:08:00,auth,INFO,200,143,auth health check ok from ip 10.90.3.204 user billing.ops@example.net
+2026-12-07 10:08:15,payments,INFO,200,180,payments health check ok from ip 192.168.1.45 user billing.ops@example.net
+2026-12-07 10:08:30,auth,INFO,200,219,auth health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:08:45,search,WARN,429,113,search health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:09:00,payments,INFO,200,156,payments health check ok from ip 172.16.8.91 user user42@example.org
+2026-12-07 10:09:15,auth,INFO,200,112,auth health check ok from ip 172.16.8.91 user billing.ops@example.net
+2026-12-07 10:09:30,auth,INFO,200,205,auth health check ok from ip 192.168.1.45 user billing.ops@example.net
+2026-12-07 10:09:45,search,INFO,200,200,search health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:10:00,payments,WARN,429,86,payments health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:10:15,payments,INFO,200,170,payments health check ok from ip 10.24.18.12 user oncall.test@example.com
+2026-12-07 10:10:30,payments,INFO,200,123,payments health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:10:45,auth,INFO,200,190,auth health check ok from ip 10.24.18.12 user oncall.test@example.com
+2026-12-07 10:11:00,search,INFO,200,169,search health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:11:15,auth,WARN,429,77,auth health check ok from ip 10.90.3.204 user billing.ops@example.net
+2026-12-07 10:11:30,auth,INFO,200,112,auth health check ok from ip 10.90.3.204 user oncall.test@example.com
+2026-12-07 10:11:45,search,INFO,200,96,search health check ok from ip 192.168.1.45 user user42@example.org
+2026-12-07 10:12:00,search,INFO,200,211,search health check ok from ip 192.168.1.45 user user42@example.org
+2026-12-07 10:12:15,search,INFO,200,160,search health check ok from ip 10.24.18.12 user oncall.test@example.com
+2026-12-07 10:12:30,auth,WARN,429,61,auth health check ok from ip 192.168.1.45 user oncall.test@example.com
+2026-12-07 10:12:45,search,INFO,200,186,search health check ok from ip 172.16.8.91 user billing.ops@example.net
+2026-12-07 10:13:00,auth,INFO,200,46,auth health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:13:15,search,INFO,200,60,search health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:13:30,auth,INFO,200,129,auth health check ok from ip 10.24.18.12 user billing.ops@example.net
+2026-12-07 10:13:45,auth,WARN,429,116,auth health check ok from ip 10.90.3.204 user oncall.test@example.com
+2026-12-07 10:14:00,search,INFO,200,78,search health check ok from ip 10.90.3.204 user oncall.test@example.com
+2026-12-07 10:14:15,payments,INFO,200,149,payments health check ok from ip 172.16.8.91 user oncall.test@example.com
+2026-12-07 10:14:30,auth,INFO,200,213,auth health check ok from ip 10.90.3.204 user user42@example.org
+2026-12-07 10:14:45,payments,INFO,200,150,payments health check ok from ip 10.90.3.204 user billing.ops@example.net
+2026-12-07 10:15:00,payments,ERROR,502,1121,Gateway timeout calling upstream from 10.24.18.12 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:15:05,payments,WARN,504,1684,Payment charge failed for oncall.test@example.com ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:15:10,payments,ERROR,502,2794,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:15:15,payments,WARN,504,3114,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:15:20,payments,ERROR,502,2871,Gateway timeout calling upstream from 172.16.8.91 token=sess_8877665544332211
+2026-12-07 10:15:25,payments,WARN,504,2499,Gateway timeout calling upstream from 192.168.1.45 token=sess_8877665544332211
+2026-12-07 10:15:30,payments,ERROR,502,1677,Gateway timeout calling upstream from 192.168.1.45 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:15:35,payments,WARN,504,1105,Gateway timeout calling upstream from 10.90.3.204 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:15:40,payments,ERROR,502,3337,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:15:45,payments,WARN,504,3335,Gateway timeout calling upstream from 10.24.18.12 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:15:50,payments,ERROR,502,2186,Payment charge failed for user42@example.org ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:15:55,payments,WARN,504,2195,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:16:00,payments,ERROR,502,1773,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:16:05,payments,WARN,504,2067,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:16:10,payments,ERROR,502,3171,Gateway timeout calling upstream from 192.168.1.45 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:16:15,payments,WARN,504,3166,Gateway timeout calling upstream from 172.16.8.91 token=sess_8877665544332211
+2026-12-07 10:16:20,payments,ERROR,502,1981,Payment charge failed for oncall.test@example.com ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:16:25,payments,WARN,504,1080,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:16:30,payments,ERROR,502,2709,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:16:35,payments,WARN,504,1047,Payment charge failed for user42@example.org ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:16:40,payments,ERROR,502,2393,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:16:45,payments,WARN,504,3193,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:16:50,payments,ERROR,502,1001,Gateway timeout calling upstream from 172.16.8.91 token=sess_8877665544332211
+2026-12-07 10:16:55,payments,WARN,504,1342,Payment charge failed for user42@example.org ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:17:00,payments,ERROR,502,2332,Payment charge failed for oncall.test@example.com ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:17:05,payments,WARN,504,2244,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:17:10,payments,ERROR,502,3096,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:17:15,payments,WARN,504,1987,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:17:20,payments,ERROR,502,2184,Gateway timeout calling upstream from 10.90.3.204 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:17:25,payments,WARN,504,2686,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:17:30,payments,ERROR,502,2252,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:17:35,payments,WARN,504,2572,Gateway timeout calling upstream from 192.168.1.45 token=sess_8877665544332211
+2026-12-07 10:17:40,payments,ERROR,502,2622,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:17:45,payments,WARN,504,901,Payment charge failed for oncall.test@example.com ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:17:50,payments,ERROR,502,2709,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:17:55,payments,WARN,504,1247,Gateway timeout calling upstream from 192.168.1.45 token=sess_8877665544332211
+2026-12-07 10:18:00,payments,ERROR,502,1715,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:18:05,payments,WARN,504,1198,Payment charge failed for billing.ops@example.net ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:18:10,payments,ERROR,502,2536,Payment charge failed for billing.ops@example.net ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:18:15,payments,WARN,504,1796,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:18:20,payments,ERROR,502,1446,Gateway timeout calling upstream from 10.90.3.204 token=sess_8877665544332211
+2026-12-07 10:18:25,payments,WARN,504,2844,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:18:30,payments,ERROR,502,1879,Payment charge failed for oncall.test@example.com ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:18:35,payments,WARN,504,2275,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:18:40,payments,ERROR,502,1525,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:18:45,payments,WARN,504,2808,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:18:50,payments,ERROR,502,980,Payment charge failed for oncall.test@example.com ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:18:55,payments,WARN,504,2616,Payment charge failed for oncall.test@example.com ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:00,payments,ERROR,502,1018,Payment charge failed for billing.ops@example.net ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:05,payments,WARN,504,1422,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:19:10,payments,ERROR,502,2655,Payment charge failed for oncall.test@example.com ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:15,payments,WARN,504,2240,Payment charge failed for user42@example.org ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:20,payments,ERROR,502,2626,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:25,payments,WARN,504,1818,Gateway timeout calling upstream from 10.24.18.12 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:19:30,payments,ERROR,502,1524,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:35,payments,WARN,504,1949,Payment charge failed for billing.ops@example.net ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:19:40,payments,ERROR,502,1342,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:19:45,payments,WARN,504,1712,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:19:50,payments,ERROR,502,1068,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:19:55,payments,WARN,504,2297,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:00,payments,ERROR,502,2783,Payment charge failed for oncall.test@example.com ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:05,payments,WARN,504,2684,Payment charge failed for oncall.test@example.com ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:10,payments,ERROR,502,1898,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:15,payments,WARN,504,1644,Payment charge failed for user42@example.org ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:20,payments,ERROR,502,3341,Gateway timeout calling upstream from 192.168.1.45 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:20:25,payments,WARN,504,2564,Payment charge failed for billing.ops@example.net ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:30,payments,ERROR,502,970,Payment charge failed for oncall.test@example.com ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:35,payments,WARN,504,3282,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:20:40,payments,ERROR,502,3154,Payment charge failed for billing.ops@example.net ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:20:45,payments,WARN,504,1929,Gateway timeout calling upstream from 172.16.8.91 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:20:50,payments,ERROR,502,3094,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:20:55,payments,WARN,504,3314,Payment charge failed for oncall.test@example.com ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:21:00,payments,ERROR,502,1634,Gateway timeout calling upstream from 192.168.1.45 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:21:05,payments,WARN,504,1123,Gateway timeout calling upstream from 192.168.1.45 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:21:10,payments,ERROR,502,3251,Gateway timeout calling upstream from 192.168.1.45 token=sess_8877665544332211
+2026-12-07 10:21:15,payments,WARN,504,1110,Payment charge failed for oncall.test@example.com ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:21:20,payments,ERROR,502,1203,Gateway timeout calling upstream from 10.24.18.12 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:21:25,payments,WARN,504,1385,Payment charge failed for billing.ops@example.net ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:21:30,payments,ERROR,502,2117,Gateway timeout calling upstream from 10.90.3.204 token=sess_8877665544332211
+2026-12-07 10:21:35,payments,WARN,504,1764,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:21:40,payments,ERROR,502,1207,Payment charge failed for user42@example.org ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:21:45,payments,WARN,504,1033,Gateway timeout calling upstream from 172.16.8.91 token=sess_8877665544332211
+2026-12-07 10:21:50,payments,ERROR,502,1856,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:21:55,payments,WARN,504,1510,Payment charge failed for oncall.test@example.com ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:22:00,payments,ERROR,502,3337,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:22:05,payments,WARN,504,2548,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:22:10,payments,ERROR,502,2220,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:22:15,payments,WARN,504,2003,Gateway timeout calling upstream from 10.24.18.12 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:22:20,payments,ERROR,502,3297,Payment charge failed for oncall.test@example.com ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:22:25,payments,WARN,504,2265,DB pool exhausted on payments node 10.90.3.204 latency high
+2026-12-07 10:22:30,payments,ERROR,502,2929,Gateway timeout calling upstream from 192.168.1.45 token=sess_8877665544332211
+2026-12-07 10:22:35,payments,WARN,504,2188,DB pool exhausted on payments node 10.24.18.12 latency high
+2026-12-07 10:22:40,payments,ERROR,502,3122,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:22:45,payments,WARN,504,2941,Payment charge failed for oncall.test@example.com ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:22:50,payments,ERROR,502,2694,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:22:55,payments,WARN,504,3156,Payment charge failed for oncall.test@example.com ip=172.16.8.91 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:23:00,payments,ERROR,502,1381,Payment charge failed for billing.ops@example.net ip=192.168.1.45 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:23:05,payments,WARN,504,2876,Gateway timeout calling upstream from 10.90.3.204 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:23:10,payments,ERROR,502,3355,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:23:15,payments,WARN,504,1994,Gateway timeout calling upstream from 10.24.18.12 token=sess_8877665544332211
+2026-12-07 10:23:20,payments,ERROR,502,2729,Payment charge failed for user42@example.org ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:23:25,payments,WARN,504,1672,Payment charge failed for oncall.test@example.com ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:23:30,payments,ERROR,502,2837,Gateway timeout calling upstream from 10.90.3.204 token=sess_8877665544332211
+2026-12-07 10:23:35,payments,WARN,504,1417,Gateway timeout calling upstream from 192.168.1.45 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:23:40,payments,ERROR,502,1490,Payment charge failed for oncall.test@example.com ip=10.90.3.204 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:23:45,payments,WARN,504,2528,DB pool exhausted on payments node 192.168.1.45 latency high
+2026-12-07 10:23:50,payments,ERROR,502,2898,DB pool exhausted on payments node 172.16.8.91 latency high
+2026-12-07 10:23:55,payments,WARN,504,1270,Gateway timeout calling upstream from 10.90.3.204 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:00,payments,ERROR,502,2126,Payment charge failed for user42@example.org ip=10.24.18.12 key=sk_test_FAKE1234567890abcdef
+2026-12-07 10:24:05,payments,WARN,504,2435,Gateway timeout calling upstream from 10.90.3.204 token=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:10,auth,INFO,200,259,Token validation failed for oncall.test@example.com from 10.90.3.204 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:15,auth,ERROR,401,589,Token validation failed for billing.ops@example.net from 172.16.8.91 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:20,auth,INFO,200,552,Token validation failed for billing.ops@example.net from 192.168.1.45 bearer=sess_8877665544332211
+2026-12-07 10:24:25,auth,INFO,200,341,Token validation failed for billing.ops@example.net from 10.24.18.12 bearer=sess_8877665544332211
+2026-12-07 10:24:30,auth,ERROR,401,374,Token validation failed for billing.ops@example.net from 172.16.8.91 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:35,auth,INFO,200,532,Token validation failed for user42@example.org from 192.168.1.45 bearer=sess_8877665544332211
+2026-12-07 10:24:40,auth,INFO,200,336,Token validation failed for user42@example.org from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:45,auth,ERROR,401,473,Token validation failed for user42@example.org from 10.24.18.12 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:24:50,auth,INFO,200,470,Token validation failed for billing.ops@example.net from 192.168.1.45 bearer=sess_8877665544332211
+2026-12-07 10:24:55,auth,INFO,200,382,Token validation failed for oncall.test@example.com from 10.90.3.204 bearer=sess_8877665544332211
+2026-12-07 10:25:00,auth,ERROR,401,88,Token validation failed for billing.ops@example.net from 10.24.18.12 bearer=sess_8877665544332211
+2026-12-07 10:25:05,auth,INFO,200,373,Token validation failed for oncall.test@example.com from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:25:10,auth,INFO,200,274,Token validation failed for billing.ops@example.net from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:25:15,auth,ERROR,401,179,Token validation failed for billing.ops@example.net from 10.24.18.12 bearer=sess_8877665544332211
+2026-12-07 10:25:20,auth,INFO,200,531,Token validation failed for oncall.test@example.com from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:25:25,auth,INFO,200,172,Token validation failed for user42@example.org from 192.168.1.45 bearer=sess_8877665544332211
+2026-12-07 10:25:30,auth,ERROR,401,259,Token validation failed for oncall.test@example.com from 172.16.8.91 bearer=sess_8877665544332211
+2026-12-07 10:25:35,auth,INFO,200,623,Token validation failed for billing.ops@example.net from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:25:40,auth,INFO,200,343,Token validation failed for user42@example.org from 192.168.1.45 bearer=sess_8877665544332211
+2026-12-07 10:25:45,auth,ERROR,401,197,Token validation failed for user42@example.org from 10.24.18.12 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:25:50,auth,INFO,200,311,Token validation failed for billing.ops@example.net from 10.90.3.204 bearer=sess_8877665544332211
+2026-12-07 10:25:55,auth,INFO,200,172,Token validation failed for user42@example.org from 10.24.18.12 bearer=sess_8877665544332211
+2026-12-07 10:26:00,auth,ERROR,401,629,Token validation failed for oncall.test@example.com from 10.90.3.204 bearer=sess_8877665544332211
+2026-12-07 10:26:05,auth,INFO,200,348,Token validation failed for billing.ops@example.net from 10.90.3.204 bearer=sess_8877665544332211
+2026-12-07 10:26:10,auth,INFO,200,190,Token validation failed for billing.ops@example.net from 172.16.8.91 bearer=sess_8877665544332211
+2026-12-07 10:26:15,auth,ERROR,401,105,Token validation failed for billing.ops@example.net from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:26:20,auth,INFO,200,144,Token validation failed for billing.ops@example.net from 10.90.3.204 bearer=sess_8877665544332211
+2026-12-07 10:26:25,auth,INFO,200,498,Token validation failed for oncall.test@example.com from 172.16.8.91 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:26:30,auth,ERROR,401,118,Token validation failed for user42@example.org from 10.90.3.204 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:26:35,auth,INFO,200,179,Token validation failed for oncall.test@example.com from 172.16.8.91 bearer=sess_8877665544332211
+2026-12-07 10:26:40,auth,INFO,200,544,Token validation failed for user42@example.org from 10.90.3.204 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:26:45,auth,ERROR,401,504,Token validation failed for billing.ops@example.net from 10.24.18.12 bearer=sess_8877665544332211
+2026-12-07 10:26:50,auth,INFO,200,497,Token validation failed for user42@example.org from 10.24.18.12 bearer=sess_8877665544332211
+2026-12-07 10:26:55,auth,INFO,200,302,Token validation failed for user42@example.org from 10.90.3.204 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:27:00,auth,ERROR,401,451,Token validation failed for oncall.test@example.com from 192.168.1.45 bearer=sess_8877665544332211
+2026-12-07 10:27:05,auth,INFO,200,142,Token validation failed for user42@example.org from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:27:10,auth,INFO,200,205,Token validation failed for user42@example.org from 10.24.18.12 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:27:15,auth,ERROR,401,101,Token validation failed for oncall.test@example.com from 192.168.1.45 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:27:20,auth,INFO,200,208,Token validation failed for billing.ops@example.net from 172.16.8.91 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:27:25,auth,INFO,200,647,Token validation failed for oncall.test@example.com from 172.16.8.91 bearer=tok_live_98a7bc65d4e3f2a1
+2026-12-07 10:27:30,search,INFO,200,134,Query index hit from 172.16.8.91
+2026-12-07 10:27:35,search,INFO,200,50,Query index hit from 192.168.1.45
+2026-12-07 10:27:40,search,INFO,200,87,Query index hit from 172.16.8.91
+2026-12-07 10:27:45,search,INFO,200,188,Query index hit from 192.168.1.45
+2026-12-07 10:27:50,search,INFO,200,94,Query index hit from 10.24.18.12
+2026-12-07 10:27:55,search,INFO,200,56,Query index hit from 172.16.8.91
+2026-12-07 10:28:00,search,INFO,200,53,Query index hit from 192.168.1.45
+2026-12-07 10:28:05,search,INFO,200,110,Query index hit from 192.168.1.45
+2026-12-07 10:28:10,search,INFO,200,54,Query index hit from 172.16.8.91
+2026-12-07 10:28:15,search,INFO,200,117,Query index hit from 10.24.18.12
+2026-12-07 10:28:20,search,INFO,200,82,Query index hit from 10.90.3.204
+2026-12-07 10:28:25,search,INFO,200,184,Query index hit from 10.24.18.12
+2026-12-07 10:28:30,search,INFO,200,66,Query index hit from 10.90.3.204
+2026-12-07 10:28:35,search,INFO,200,164,Query index hit from 192.168.1.45
+2026-12-07 10:28:40,search,INFO,200,181,Query index hit from 10.24.18.12
+2026-12-07 10:28:45,search,INFO,200,165,Query index hit from 172.16.8.91
+2026-12-07 10:28:50,search,INFO,200,61,Query index hit from 192.168.1.45
+2026-12-07 10:28:55,search,INFO,200,167,Query index hit from 10.24.18.12
+2026-12-07 10:29:00,search,INFO,200,65,Query index hit from 10.90.3.204
+2026-12-07 10:29:05,search,INFO,200,152,Query index hit from 10.90.3.204
+2026-12-07 10:29:10,search,INFO,200,77,Query index hit from 10.90.3.204
+2026-12-07 10:29:15,search,INFO,200,163,Query index hit from 10.24.18.12
+2026-12-07 10:29:20,search,INFO,200,70,Query index hit from 192.168.1.45
+2026-12-07 10:29:25,search,INFO,200,87,Query index hit from 10.24.18.12
+2026-12-07 10:29:30,search,INFO,200,82,Query index hit from 192.168.1.45
+2026-12-07 10:29:35,search,INFO,200,190,Query index hit from 192.168.1.45
+2026-12-07 10:29:40,search,INFO,200,147,Query index hit from 192.168.1.45
+2026-12-07 10:29:45,search,INFO,200,166,Query index hit from 10.90.3.204
+2026-12-07 10:29:50,search,INFO,200,75,Query index hit from 10.24.18.12
+2026-12-07 10:29:55,search,INFO,200,105,Query index hit from 10.90.3.204
+2026-12-07 10:30:00,payments,INFO,200,98,payments normal traffic ok
+2026-12-07 10:30:15,payments,INFO,200,126,payments normal traffic ok
+2026-12-07 10:30:30,payments,INFO,200,142,payments normal traffic ok
+2026-12-07 10:30:45,payments,INFO,200,64,payments normal traffic ok
+2026-12-07 10:31:00,payments,INFO,200,149,payments normal traffic ok
+2026-12-07 10:31:15,payments,INFO,200,210,payments normal traffic ok
+2026-12-07 10:31:30,payments,INFO,200,135,payments normal traffic ok
+2026-12-07 10:31:45,auth,INFO,200,161,auth normal traffic ok
+2026-12-07 10:32:00,auth,INFO,200,63,auth normal traffic ok
+2026-12-07 10:32:15,auth,INFO,200,63,auth normal traffic ok
+2026-12-07 10:32:30,payments,INFO,200,64,payments normal traffic ok
+2026-12-07 10:32:45,search,INFO,200,135,search normal traffic ok
+2026-12-07 10:33:00,auth,INFO,200,182,auth normal traffic ok
+2026-12-07 10:33:15,auth,INFO,200,190,auth normal traffic ok
+2026-12-07 10:33:30,search,INFO,200,183,search normal traffic ok
+2026-12-07 10:33:45,payments,INFO,200,71,payments normal traffic ok
+2026-12-07 10:34:00,payments,INFO,200,130,payments normal traffic ok
+2026-12-07 10:34:15,search,INFO,200,148,search normal traffic ok
+2026-12-07 10:34:30,search,INFO,200,53,search normal traffic ok
+2026-12-07 10:34:45,payments,INFO,200,193,payments normal traffic ok
+2026-12-07 10:35:00,payments,INFO,200,130,payments normal traffic ok
+2026-12-07 10:35:15,auth,INFO,200,187,auth normal traffic ok
+2026-12-07 10:35:30,search,INFO,200,94,search normal traffic ok
+2026-12-07 10:35:45,auth,INFO,200,208,auth normal traffic ok
+2026-12-07 10:36:00,payments,INFO,200,97,payments normal traffic ok
+2026-12-07 10:36:15,auth,INFO,200,129,auth normal traffic ok
+2026-12-07 10:36:30,search,INFO,200,134,search normal traffic ok
+2026-12-07 10:36:45,auth,INFO,200,111,auth normal traffic ok
+2026-12-07 10:37:00,search,INFO,200,97,search normal traffic ok
+2026-12-07 10:37:15,payments,INFO,200,183,payments normal traffic ok
+2026-12-07 10:37:30,search,ERROR,500,1128,Search shard timeout for 10.24.18.12
+2026-12-07 10:37:45,search,INFO,200,208,search normal traffic ok
+2026-12-07 10:38:00,search,INFO,200,108,search normal traffic ok
+2026-12-07 10:38:15,auth,INFO,200,86,auth normal traffic ok
+2026-12-07 10:38:30,payments,INFO,200,119,payments normal traffic ok
+2026-12-07 10:38:45,payments,INFO,200,129,payments normal traffic ok
+2026-12-07 10:39:00,auth,INFO,200,86,auth normal traffic ok
+2026-12-07 10:39:15,auth,INFO,200,184,auth normal traffic ok
+2026-12-07 10:39:30,search,INFO,200,142,search normal traffic ok
+2026-12-07 10:39:45,auth,INFO,200,76,auth normal traffic ok
+2026-12-07 10:40:00,search,INFO,200,202,search normal traffic ok
+2026-12-07 10:40:15,auth,INFO,200,63,auth normal traffic ok
+2026-12-07 10:40:30,search,INFO,200,175,search normal traffic ok
+2026-12-07 10:40:45,auth,INFO,200,136,auth normal traffic ok
+2026-12-07 10:41:00,payments,INFO,200,156,payments normal traffic ok
+2026-12-07 10:41:15,payments,INFO,200,80,payments normal traffic ok
+2026-12-07 10:41:30,payments,INFO,200,119,payments normal traffic ok
+2026-12-07 10:41:45,search,INFO,200,123,search normal traffic ok
+2026-12-07 10:42:00,search,INFO,200,192,search normal traffic ok
+2026-12-07 10:42:15,auth,INFO,200,53,auth normal traffic ok
+2026-12-07 10:42:30,auth,INFO,200,80,auth normal traffic ok
+2026-12-07 10:42:45,search,INFO,200,52,search normal traffic ok
+2026-12-07 10:43:00,search,INFO,200,60,search normal traffic ok
+2026-12-07 10:43:15,payments,INFO,200,153,payments normal traffic ok
+2026-12-07 10:43:30,search,INFO,200,148,search normal traffic ok
+2026-12-07 10:43:45,payments,INFO,200,195,payments normal traffic ok
+2026-12-07 10:44:00,payments,INFO,200,146,payments normal traffic ok
+2026-12-07 10:44:15,payments,INFO,200,95,payments normal traffic ok
+2026-12-07 10:44:30,search,INFO,200,69,search normal traffic ok
+2026-12-07 10:44:45,payments,INFO,200,150,payments normal traffic ok
+2026-12-07 10:45:00,auth,INFO,200,112,auth normal traffic ok
+2026-12-07 10:45:15,search,INFO,200,191,search normal traffic ok
+2026-12-07 10:45:30,payments,INFO,200,174,payments normal traffic ok
+2026-12-07 10:45:45,search,INFO,200,118,search normal traffic ok
+2026-12-07 10:46:00,auth,INFO,200,96,auth normal traffic ok
+2026-12-07 10:46:15,payments,INFO,200,193,payments normal traffic ok
+2026-12-07 10:46:30,auth,INFO,200,41,auth normal traffic ok
+2026-12-07 10:46:45,auth,INFO,200,117,auth normal traffic ok
+2026-12-07 10:47:00,auth,INFO,200,75,auth normal traffic ok
+2026-12-07 10:47:15,payments,INFO,200,114,payments normal traffic ok
+2026-12-07 10:47:30,payments,INFO,200,70,payments normal traffic ok
+2026-12-07 10:47:45,auth,INFO,200,167,auth normal traffic ok
+2026-12-07 10:48:00,search,INFO,200,150,search normal traffic ok
+2026-12-07 10:48:15,auth,INFO,200,73,auth normal traffic ok
+2026-12-07 10:48:30,payments,INFO,200,176,payments normal traffic ok
+2026-12-07 10:48:45,search,ERROR,500,735,Search shard timeout for 192.168.1.45
+2026-12-07 10:49:00,auth,INFO,200,141,auth normal traffic ok
+2026-12-07 10:49:15,search,INFO,200,50,search normal traffic ok
+2026-12-07 10:49:30,payments,INFO,200,44,payments normal traffic ok
+2026-12-07 10:49:45,payments,INFO,200,59,payments normal traffic ok
+2026-12-07 10:50:00,payments,INFO,200,187,payments normal traffic ok
+2026-12-07 10:50:15,payments,INFO,200,186,payments normal traffic ok
+2026-12-07 10:50:30,payments,INFO,200,203,payments normal traffic ok
+2026-12-07 10:50:45,payments,INFO,200,114,payments normal traffic ok
+2026-12-07 10:51:00,auth,INFO,200,143,auth normal traffic ok
+2026-12-07 10:51:15,auth,INFO,200,123,auth normal traffic ok
+2026-12-07 10:51:30,auth,INFO,200,198,auth normal traffic ok
+2026-12-07 10:51:45,payments,INFO,200,132,payments normal traffic ok
+2026-12-07 10:52:00,auth,INFO,200,151,auth normal traffic ok
+2026-12-07 10:52:15,auth,INFO,200,102,auth normal traffic ok
+2026-12-07 10:52:30,payments,INFO,200,190,payments normal traffic ok
+2026-12-07 10:52:45,payments,INFO,200,174,payments normal traffic ok
+2026-12-07 10:53:00,auth,INFO,200,141,auth normal traffic ok
+2026-12-07 10:53:15,payments,INFO,200,126,payments normal traffic ok
+2026-12-07 10:53:30,auth,INFO,200,125,auth normal traffic ok
+2026-12-07 10:53:45,auth,INFO,200,59,auth normal traffic ok
+2026-12-07 10:54:00,search,INFO,200,202,search normal traffic ok
+2026-12-07 10:54:15,auth,INFO,200,175,auth normal traffic ok
+2026-12-07 10:54:30,search,INFO,200,89,search normal traffic ok
+2026-12-07 10:54:45,payments,INFO,200,129,payments normal traffic ok
+2026-12-07 10:55:00,search,INFO,200,205,search normal traffic ok
+2026-12-07 10:55:15,auth,INFO,200,100,auth normal traffic ok
+2026-12-07 10:55:30,auth,INFO,200,77,auth normal traffic ok
+2026-12-07 10:55:45,payments,INFO,200,90,payments normal traffic ok
+2026-12-07 10:56:00,auth,INFO,200,194,auth normal traffic ok
+2026-12-07 10:56:15,auth,INFO,200,207,auth normal traffic ok
+2026-12-07 10:56:30,auth,INFO,200,85,auth normal traffic ok
+2026-12-07 10:56:45,search,INFO,200,166,search normal traffic ok
+2026-12-07 10:57:00,payments,INFO,200,184,payments normal traffic ok
+2026-12-07 10:57:15,search,INFO,200,154,search normal traffic ok
+2026-12-07 10:57:30,search,INFO,200,184,search normal traffic ok
+2026-12-07 10:57:45,search,INFO,200,202,search normal traffic ok
+2026-12-07 10:58:00,search,INFO,200,122,search normal traffic ok
+2026-12-07 10:58:15,search,INFO,200,120,search normal traffic ok
+2026-12-07 10:58:30,auth,INFO,200,152,auth normal traffic ok
+2026-12-07 10:58:45,auth,INFO,200,160,auth normal traffic ok
+2026-12-07 10:59:00,payments,INFO,200,201,payments normal traffic ok
+2026-12-07 10:59:15,payments,INFO,200,110,payments normal traffic ok
+2026-12-07 10:59:30,search,INFO,200,54,search normal traffic ok
+2026-12-07 10:59:45,payments,INFO,200,169,payments normal traffic ok
